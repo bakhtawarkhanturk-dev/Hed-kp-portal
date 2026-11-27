@@ -15,6 +15,16 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
+      - name: Extract Android Project ZIP
+        run: |
+          unzip -q "hed-kp-portals-nov-27-2026-7-52-53-pm (1).zip" -d project
+          SETTINGS_FILE=$(find project -type f \( -name settings.gradle.kts -o -name settings.gradle \) | head -n 1)
+          if [ -z "$SETTINGS_FILE" ]; then
+            echo "ERROR: Gradle settings file not found in ZIP"
+            exit 1
+          fi
+          echo "PROJECT_DIR=$(dirname "$SETTINGS_FILE")" >> $GITHUB_ENV
+
       - name: Set up JDK
         uses: actions/setup-java@v4
         with:
@@ -27,13 +37,7 @@ jobs:
           gradle-version: '9.3.1'
 
       - name: Build APK
-        run: |
-          PROJECT_DIR=$(dirname "$(find . -name settings.gradle.kts -not -path '*/.gradle/*' | head -n 1)")
-          if [ -z "$PROJECT_DIR" ]; then
-            echo "settings.gradle.kts not found"
-            exit 1
-          fi
-          gradle -p "$PROJECT_DIR" assembleDebug
+        run: gradle -p "$PROJECT_DIR" assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
@@ -41,3 +45,4 @@ jobs:
           name: Android-APK
           path: '**/build/outputs/apk/debug/*.apk'
           if-no-files-found: error
+          
