@@ -1,0 +1,6 @@
+{
+  "name": "HED KP Portals",
+  "description": "Official portal directory for Higher Education Department, Archives and Libraries, Khyber Pakhtunkhwa, Peshawar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">HED KP Portals</string>
+
+    <!-- Official Department Header -->
+    <string name="header_department">HIGHER EDUCATION DEPARTMENT</string>
+    <string name="header_wing">ARCHIVES AND LIBRARIES</string>
+    <string name="header_location">KHYBER PAKHTUNKHWA, PESHAWAR</string>
+    <string name="logo_content_description">Higher Education Department, Archives and Libraries, Khyber Pakhtunkhwa emblem</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_subtitle">Official Digital Portal Gateway</string>
+    <string name="splash_loading">Preparing Official Portals…</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_badge">Official Portal Directory</string>
+    <string name="welcome_title">Welcome to the Official HED KP Portal Hub</string>
+    <string name="welcome_body">Access verified online services of the Higher Education Department, Archives and Libraries, Khyber Pakhtunkhwa, Peshawar. Select a service from the dashboard to open its official website directly in your browser.</string>
+    <string name="welcome_highlight_verified_title">Official Websites</string>
+    <string name="welcome_highlight_verified_desc">Direct links to authentic government portals in your external browser.</string>
+    <string name="welcome_highlight_access_title">Quick Return Navigation</string>
+    <string name="welcome_highlight_access_desc">Use your device back button anytime to return smoothly to the dashboard.</string>
+    <string name="welcome_cta_enter">Enter Dashboard</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_section_title">Official Portals</string>
+    <string name="dashboard_section_subtitle">Tap Open Portal to launch any official service in your browser.</string>
+    <string name="action_open_portal">Open Portal</string>
+    <string name="action_back_to_welcome">Welcome Screen</string>
+    <string name="action_back_to_dashboard">Back to Dashboard</string>
+    <string name="browser_open_error">No web browser found to open %1$s</string>
+    <string name="last_opened_status">Last opened: %1$s • Press Back in browser to return here</string>
+
+    <!-- Portal 1: Careers Portal -->
+    <string name="portal_careers_title">Careers Portal</string>
+    <string name="portal_careers_description">Jobs and Recruitment.</string>
+    <string name="portal_careers_url">https://careers.hed.gkp.pk/Login.aspx</string>
+
+    <!-- Portal 2: Attendance Management System -->
+    <string name="portal_ams_title">Attendance Management System</string>
+    <string name="portal_ams_description">Employee Attendance Management.</string>
+    <string name="portal_ams_url">http://ams.hed.gkp.pk</string>
+
+    <!-- Portal 3: College Admission Portal -->
+    <string name="portal_admission_title">College Admission Portal</string>
+    <string name="portal_admission_description">Online College Admissions and Registration.</string>
+    <string name="portal_admission_url">https://admission.hed.gkp.pk/apply_step1.php</string>
+
+    <!-- Portal 4: MIS HED KP -->
+    <string name="portal_mis_title">MIS HED KP</string>
+    <string name="portal_mis_description">Management Information System.</string>
+    <string name="portal_mis_url">https://175.107.63.213/login</string>
+
+    <!-- Footer -->
+    <string name="footer_powered_by">Powered by Bakhtawar Khan</string>
+</resources>
